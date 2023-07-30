@@ -1,4 +1,4 @@
-# Dangoo documentation
+# Plan
 ## Start
 ### Plan
 #### Plan
