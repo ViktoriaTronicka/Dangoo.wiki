@@ -1,7 +1,8 @@
 # Table of content
 1. [Plan 1](###Plan)
-2. [Plan 10](#Plan-10)
 
+2. [My topik title](#plan-10)
+3. [Wiktoria Tronicka](#plan-10)
 
 
 # Plan
@@ -34,3 +35,9 @@
 
 
 # Plan 10
+
+[![Watch the video](https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg)](https://www.youtube.com/embed/<VIDEO_ID>)
+
+[<img src="https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg" width="600" height="300"
+/>](https://www.youtube.com/embed/<VIDEO_ID>)
+
