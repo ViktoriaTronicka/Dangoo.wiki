@@ -36,9 +36,6 @@
 
 # Plan 10
 
-[![Watch the video](https://img.youtube.com/vi/w0wuGoHO8js/hqdefault.jpg)](https://www.youtube.com/embed/APOPm01BVrk)
-
-[<img src="https://img.youtube.com/vi/w0wuGoHO8js/hqdefault.jpg" width="600" height="300"
-/>](https://www.youtube.com/embed/w0wuGoHO8js)
+[![Watch the video](https://img.youtube.com/vi/w0wuGoHO8js/hqdefault.jpg)](https://www.youtube.com/embed/w0wuGoHO8js)
 
 
